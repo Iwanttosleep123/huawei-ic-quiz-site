@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#c7000b">
+<title>华为数字芯片机考习题库 · 数字逻辑 / Verilog / 体系结构</title>
+<meta name="description" content="华为海思数字芯片、ASIC 芯片设计、硬件逻辑岗机考练习题库：数电、Verilog/SystemVerilog、UVM 验证、计算机体系结构、存储器、低功耗、STA、DFT 与机考常识。">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23c7000b'/><text y='68' x='50' text-anchor='middle' font-size='52' fill='%23fff' font-family='sans-serif' font-weight='bold'>华</text></svg>">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="brand-logo">华</div>
+    <div class="brand-txt">
+      <b>华为数字芯片机考习题库</b>
+      <span>数字逻辑 · Verilog/SystemVerilog · 体系结构 · STA · DFT</span>
+    </div>
+    <div class="topbar-spacer"></div>
+    <div class="topbar-actions">
+      <button class="icon-btn" data-act="settings" title="答题节奏设置" aria-label="答题节奏设置">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.1 14.6a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3 1.6 1.6 0 0 0-1 1.5v.2a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-1-1.5 1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1H2.8a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.5-1 1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3h.1a1.6 1.6 0 0 0 1-1.5V2.8a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5 1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8v.1a1.6 1.6 0 0 0 1.5 1h.2a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg>
+      </button>
+      <button class="icon-btn" id="themeBtn" data-act="theme" title="切换深色/浅色"></button>
+      <button class="icon-btn" data-act="stats" title="学习统计">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg>
+      </button>
+      <button class="icon-btn" data-tab="search" title="搜题">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="view active" id="view-home"></section>
+  <section class="view" id="view-practice"></section>
+  <section class="view" id="view-result"></section>
+  <section class="view" id="view-stats"></section>
+  <section class="view" id="view-weak"></section>
+  <section class="view" id="view-list"></section>
+  <section class="view" id="view-search"></section>
+</main>
+
+<nav class="tabbar">
+  <button data-tab="home" class="on">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/></svg>
+    <span>首页</span>
+  </button>
+  <button data-act="mock">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M12 3v3"/><path d="M7 8h10l2 12H5z"/><path d="M9.5 13h5"/><path d="M9.5 16.5h5"/></svg>
+    <span>模考</span>
+  </button>
+  <button data-tab="list">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+    <span>错题</span>
+  </button>
+  <button data-tab="stats">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg>
+    <span>统计</span>
+  </button>
+  <button data-tab="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <span>搜题</span>
+  </button>
+</nav>
+
+<div class="toast" id="toast"></div>
+
+<!-- 题库数据（普通 script，可直接双击 file:// 打开） -->
+<script src="data/m1-numlogic.js"></script>
+<script src="data/m2-comb.js"></script>
+<script src="data/m3-seq.js"></script>
+<script src="data/m4-fsm.js"></script>
+<script src="data/m5-verilog.js"></script>
+<script src="data/m6-verify.js"></script>
+<script src="data/m7-arch.js"></script>
+<script src="data/m8-mem.js"></script>
+<script src="data/m9-lowpower.js"></script>
+<script src="data/m10-sta.js"></script>
+<script src="data/m11-dft.js"></script>
+<script src="data/m12-huawei.js"></script>
+<script src="data/knowledge.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

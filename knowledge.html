@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#c7000b">
+<title>知识手册 · 华为数字芯片机考习题库</title>
+<meta name="description" content="华为数字芯片机考知识点手册：按模块与两级标签浏览知识点，覆盖 300 道题的核心结论、易错点与一键专项练习。">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23c7000b'/><text y='68' x='50' text-anchor='middle' font-size='52' fill='%23fff' font-family='sans-serif' font-weight='bold'>知</text></svg>">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand-logo" href="index.html" title="返回题库">华</a>
+    <div class="brand-txt">
+      <b>知识手册</b>
+      <span>数字逻辑 · Verilog · 体系结构 · STA · DFT · 机考常识</span>
+    </div>
+    <div class="topbar-spacer"></div>
+    <div class="topbar-actions">
+      <a class="icon-btn" href="index.html" title="返回题库" aria-label="返回题库">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/></svg>
+      </a>
+      <button class="icon-btn" id="themeBtn" data-act="theme" title="切换深色/浅色" aria-label="切换深色/浅色"></button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="kb-hero" id="kbHero"></section>
+
+  <section class="kb-toolbar">
+    <div class="search-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="kbSearch" placeholder="搜索知识点、结论、易错点或题目关键词" autocomplete="off">
+    </div>
+    <div class="kb-chips" id="modChips"></div>
+    <div class="kb-chips" id="tagChips"></div>
+  </section>
+
+  <div class="kb-result" id="kbResult"></div>
+  <section id="kbList"></section>
+  <section id="kbEmpty" class="empty" hidden></section>
+
+  <div class="kb-back">
+    <a class="btn btn-line" href="index.html">← 返回题库练习</a>
+    <a class="btn btn-line" href="index.html?ids=n01,n02,n03,n04,n05,n06,n07,n08,n09,n10,n11,n12,n13,n14,n15,n16,n17,n18,n19,n20,n21,n22,n23,n24,n25&amp;title=数制与逻辑代数">练习数电基础</a>
+  </div>
+</main>
+
+<div class="toast" id="toast"></div>
+
+<!-- 题库与知识点数据 -->
+<script src="data/m1-numlogic.js"></script>
+<script src="data/m2-comb.js"></script>
+<script src="data/m3-seq.js"></script>
+<script src="data/m4-fsm.js"></script>
+<script src="data/m5-verilog.js"></script>
+<script src="data/m6-verify.js"></script>
+<script src="data/m7-arch.js"></script>
+<script src="data/m8-mem.js"></script>
+<script src="data/m9-lowpower.js"></script>
+<script src="data/m10-sta.js"></script>
+<script src="data/m11-dft.js"></script>
+<script src="data/m12-huawei.js"></script>
+<script src="data/knowledge.js"></script>
+<script src="assets/knowledge-app.js"></script>
+</body>
+</html>
